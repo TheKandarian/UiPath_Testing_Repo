@@ -1,0 +1,250 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="1293.3333333333333,2249.3333333333335" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="78">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="96">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Reads employee data from an Excel file, opens a browser window, navigates to the RPA Challenge Website, clicks on the &quot;Start&quot; button and enters the employee data into the RPA Challenge forms. &#xA;&#xA;Disclaimer: This workflow is created for demonstration purposes. " DisplayName="Sequence for debugging" sap:VirtualizedContainerService.HintSize="909,2035" sap2010:WorkflowViewState.IdRef="Sequence_3">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_Users" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" sap2010:Annotation.AnnotationText="Read an Excel File and store its data in a DataTable" DisplayName="Excel Process Scope for UsersDetails.xlsx" sap:VirtualizedContainerService.HintSize="570,625" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+      <ueab:ExcelProcessScopeX.Body>
+        <ActivityAction x:TypeArguments="ui:IExcelProcess">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+          </ActivityAction.Argument>
+          <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" CreateNewFile="False" DisplayName="Use Excel File UsersDetails.xlsx" sap:VirtualizedContainerService.HintSize="478,475" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" WorkbookPath="UsersDetails.xlsx">
+            <ueab:ExcelApplicationCard.Body>
+              <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="UsersExcel" />
+                </ActivityAction.Argument>
+                <ueab:ReadRangeX sap2010:Annotation.AnnotationText="Read data from the Excel File" DisplayName="Read Range from &quot;Sheet1&quot; and store it into dt_Users" sap:VirtualizedContainerService.HintSize="444,202" sap2010:WorkflowViewState.IdRef="ReadRangeX_1" Range="[UsersExcel.Sheet(&quot;Sheet1&quot;)]" ReadFormatting="RawValue" SaveTo="[dt_Users]" VisibleOnly="False">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ueab:ReadRangeX>
+              </ActivityAction>
+            </ueab:ExcelApplicationCard.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ueab:ExcelApplicationCard>
+        </ActivityAction>
+      </ueab:ExcelProcessScopeX.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ueab:ExcelProcessScopeX>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="Use Browser Edge: Rpa Challenge" sap:VirtualizedContainerService.HintSize="570,1310" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="652165c9-aa6e-4de3-a7fc-ed6d329e11cb" Version="V2" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Sequence - Enter the employee data into the RPA Challenge forms" sap:VirtualizedContainerService.HintSize="536,1065" sap2010:WorkflowViewState.IdRef="Sequence_4">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ClickType="Single" DisplayName="Click 'Start' Button" sap:VirtualizedContainerService.HintSize="502,194" sap2010:WorkflowViewState.IdRef="NClick_9" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="652165c9-aa6e-4de3-a7fc-ed6d329e11cb" Version="V3">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://rpachallenge.com/" DesignTimeRectangle="23, 846, 452, 54" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Start'" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Start' /&gt;" Guid="9aa05b8e-62f0-4969-951f-0692e7d8b0c8" ImageBase64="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" InformativeScreenshot="b97115310dc1b6a61a863572ddfa55b0.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Rpa Challenge' /&gt;" SearchSteps="Selector" Version="V1">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="23, 801, 452, 36" ElementType="Text" FriendlyName="'Download Excel'" FullSelectorArgument="&lt;webctrl aaname=' Download Excel cloud_download' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname=' Download Excel cloud_download' tag='A' type='' class=' col s12 m12 l12 btn waves-effect waves-light uiColorPrimary center' check:innerText='DOWNLOAD EXCEL&amp;#xD;&amp;#xA;cloud_download' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="Fill in all the fields in the RPA Challenge forms" DataTable="[dt_Users]" DisplayName="For Each Row in dt_Users DataTable" sap:VirtualizedContainerService.HintSize="502,811" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+              <ui:ForEachRow.Body>
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body - Fill in all the fields" sap:VirtualizedContainerService.HintSize="469,633" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:ForEach x:TypeArguments="sd:DataColumn" CurrentIndex="{x:Null}" DisplayName="For Each ColumnName in list of columns" sap:VirtualizedContainerService.HintSize="434,386" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[dt_Users.Columns]">
+                      <ui:ForEach.Body>
+                        <ActivityAction x:TypeArguments="sd:DataColumn">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="sd:DataColumn" Name="ColumnName" />
+                          </ActivityAction.Argument>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into Employee Data" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="398,223" sap2010:WorkflowViewState.IdRef="NTypeInto_8" ScopeIdentifier="652165c9-aa6e-4de3-a7fc-ed6d329e11cb" Text="[CurrentRow(ColumnName).ToString]" Version="V3">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="https://rpachallenge.com/" DesignTimeRectangle="598, 258, 396, 46" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'INPUT GiYbx'" FullSelectorArgument="[string.Format(&quot;&lt;webctrl tag='LABEL' aaname='{0}' /&gt;&lt;nav up='1' /&gt;&lt;webctrl tag='INPUT' /&gt;&quot;, ColumnName)]" FuzzySelectorArgument="&lt;webctrl id='GiYbx' tag='INPUT' type='' class='ng-untouched ng-pristine ng-invalid' aaname='' /&gt;" Guid="1e6ed9a5-e74a-4e6d-b06a-a9b793df663b" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAZAAAAAyCAYAAAByHI2dAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADWSURBVHhe7dWxEYAwEANB91/Et4ozAgjAF+/OKFEDty4ACNbzAIA/BASAREAASAQEgERAAEgEBIBEQABIBASAREAASAQEgERAAEgEBIBEQABIBASAREAASAQEgERAAEgEBIBEQABIBASAREAASAQEgERAAEgEBIBEQABIBASAREAASAQEgERAAEgEBIBEQABIBASAREAASAQEgERAAEgEBIBEQABIBASAREAASAQEgERAAEgEBIBEQABIBASAREAASAQEgOQOyMyYmZl97hUQADghIAAkGwbHl3icDG+pAAAAAElFTkSuQmCC" InformativeScreenshot="b459eec08b6d3c80964e4b1834c95b1f.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Rpa Challenge' /&gt;" SearchSteps="Selector" Version="V1" Visibility="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target DesignTimeRectangle="598, 238, 64, 17" ElementType="Text" FriendlyName="'First Name'" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='First Name' check:innerText='First Name' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEQAAAAVCAYAAAD/wUjgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMZSURBVFhH7ZaBattIEIb7/g+xeJGwwOo5p9RBoKLgUBFRt+qpdVBRwVTYxJxyJk5UsFFw+A7Jsr1Seq2vCXfQ+ocFe9aznv12ZnafcVBNz5qGX10HIA0dgDR0ANLQ94Hcr1jdN40/r7ZA8j9jhhdDZcSkyxXRiUA4cd1rH+UZ2WLVtK61TInjKYuaMSf9NGRyUzP+59oCSc9NZKeH4zjV8IhvgeuE5LrutI+K9YQdNc1rXfmYQtB9O1eMKX5HYH9UTP+DakDM87Q+C2SxhxdnyueU5I2L/Topbau/hvRLgC7+p2qDlwG9jkS0uyXc4FJdsQLSNjG1LsE2Ix4CyT4PcMu1+4SXGZN3zjaW6TuHYDwnOnOwbRv3PGZelPZ1jH9qYR079C9m1HL0bsbwrDrw0wHJF3Vyre8CUe1lFmk6pu0TjudwE9BtmfRHM7JpSE8T9D7kcDNhYOuI3/pl+T0ogwJIxyd5byGOw6p06kBS30RoFt7FhNk0xvvdQGpiG0tkC0TLxI2nZOW8RL5w6D13CMczZuNBGc82C5cxjiaxXsVMb2dM/nAwWib+1TaqUv9YMpuTaAKplcHIRbZdkrv116IPRZOd3zdLpuOTsiA8FljvCyQqkBGuNOhPVKcpnlEH0n2jlNxtQFfodZ+ohzgKKCKa+Sby5UiZrPbs1m01IMZZQnabrUe+s6tA6lm0YHRqIlsS48hlMNql6H5AiiVCrJZFuFCAlD3GpuldQFCB1PtNhC0aJ678T5lRUkdvK0MTiOcD1E72r0vma7/hPmc+DnGMXYruDaRgUpZOH3cDZBliCYtwqTrlZTb9KJDJmY7RH+0OfDMaN+HjgHy0ER2PtHqnTF8Z2yu6BHKyH5Ai04rNCrHZZM7whUDaEVm1dvbZLW+mHwXCpYeh2USbRno3xes0b7rHAilLxkC0JLoukW2b4aaBXgVYurpJRQ+AUDVo5beLBO9IrtfWJPpxgHfyCCDAPCoaqUC2daSUmKejxlton5fqXlqRVz3nyXWXkz/xS3n1jWCfCMjPowOQhg5AGjoAaegApKG/Actadto8PhM0AAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, Image" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                        </ActivityAction>
+                      </ui:ForEach.Body>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:ForEach>
+                    <uix:NClick ClickType="Single" DisplayName="Click 'Submit'" sap:VirtualizedContainerService.HintSize="434,187" sap2010:WorkflowViewState.IdRef="NClick_10" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="652165c9-aa6e-4de3-a7fc-ed6d329e11cb" Version="V3">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="https://rpachallenge.com/" DesignTimeRectangle="586, 589, 116, 36" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Submit'" FullSelectorArgument="&lt;webctrl tag='INPUT' type='submit' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='submit' class='btn uiColorButton' aaname='Submit' check:text='Submit' /&gt;" Guid="20cbcd3a-1dc3-4a2a-aaa0-1c7248818d87" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAHgAAAAoCAYAAAA16j4lAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO+SURBVHhe7ZxNSxtRFIbnL7T0D+SvZNmV67R040q61F0QNwa66KJgFi2ICBJBVIrYECiGgAsLglpURoogBCQfIoyB6GiM85Z3vpy5kyxCUpsZzsADuZlz74Tz3K+BzGiWZeHp6Qndbtfm8fHRptPpCDHC8+Z5pFO61Ty5PPnw8ID7+3uYphni7u5OGENUT3RHh55outX4gT3gofQNTx/ewJrQhBhDh3RJp3Sr0TZ7g8hNDnRJp3SrcVi3Wq1IkBBv6JRuNZq+vr6OBAjxhk7pVru9vUWz2YwECPGGTulWBCeUkOBGoxEJEOINnYrgBOMLbrfbIjiB0CndiuCEIoITjghOOOMneOYjcLAHVHVALwLL6fD5hXmgMh+tN5GGVSqE45fzQKUQZmOyd73I90FSsL4XgNJ0uG2/PBm9jk8e1pza3ssxXoKXNoEOALPuCDZM2MfvQGJ3dAA6oNadmAbaAI4DsccG0DWctkiTZQCtMqwppR4ugH4icpvO72iXw2375ezzNWqGE1tzy9U94EuPNl+IsRLMHNtJ85OfAv5QciD5gwoOSiGerP1MuB6Pgz6jWHc7Wl/BAZbKAAxgqUc7/4HxEnzJnl+IfB9iWMGROLdsmoC5B/idy2Uq74x6IoKHhEljcirTgVGsMJTgFKzSoSLAq1d0loddZc3frzvi2flE8JBMZYBzd53kca0DPxXZgwqOHAawGpQYqHdQB4xi4FwW4Oy8mxbBI2UqDWslD5zXXSeBpA8quM1NTgaWTRbQ2aYBLKei9eYKnKuBLffcj0Oge2hP2yL4X8EkM+lrbnlgwaqElCPrcrFHPXdTZ+8DJm1PXnsieGgmgaYJVJVNlp0wAFtueXXPEb6q1Pd2xzveyOwvAdXgrKB0jIUigDqww+s8795F8Cjghobyfrnrbi4L1Eyg40yTTpw7sto6sJKBNcvpfBFoqfe3vaboDKwKZwDeJnm3ROrITwM1d7m+yPttieCR8BY4vnjeZPFo6cDXwKgkM1ngUtlANctATmmv1yarYwAHnwNxqmAN1hpHb1iSCB41s2/73yr5pGDllNsaIcT4ChZGgghOOCI44YjghCOCE44ITji+YPnbbDKhU/lfdIIJCZZHV5KHPJuUcHzBfMSQhcf3ryNBQjyhSzq1Hx/lux34LGlj9RM6715FgoV4QYd0Sad0q/GlHTc3N6hWqzg6OsL29jY2NjZs1tfXhRjg+aI7OqRLOqVb+x0dnKuvrq7sE2dnZzg9PbU5OTkRYoDni+7okC7plG7/AtzCAuf/tVBPAAAAAElFTkSuQmCC" InformativeScreenshot="046f74e674a58c007fa5823fd85b73be.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Rpa Challenge' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                              <uix:Target DesignTimeRectangle="12, 122, 249, 64" ElementType="Text" FriendlyName="'RPA Challenge'" FullSelectorArgument="&lt;webctrl tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='A' type='' class='brand-logo' aaname='RPA Challenge' check:innerText='RPA Challenge' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAP0AAABECAYAAABK8DNBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAA15SURBVHhe7Z3LTxxHHsfZ00orxTyc/AEc98htz8jxAz+SzZGrL5sQxw+wD0GrvbA3I+0B35APSESWrNmVZY28XgvLstiRd4RaCdhjwDAg8LiBAdpAxq3RaPRbVc90z6+qq6ur58WE+ZX0UcJUdXfVr+pbz1+3O2zbBhmfPn1yyOVyBEGcIDpEsTNYxNHREXz8+BH29/dhb28Pdnd3IZvNEgTxG4cTPRvZf/31V7AsC/4zvw4jj97AnyaS8Ie/zULHjy8JgjgJYMEfHh5CZmsHxv6dgt+NShITBPHbBwv+v4ub8Mfx//kTEQRxcnDX8Gzd/vcnb/wJCII4Wbij/NOf0zSlJ4h2gIme7dDf/Oe8P5IgiJMH263f2dmBvn+88kcSBHHyYKI3TRN+/1dJJEEQJw9X9L4IgiBOJszz7sOHD/4IgiBOJkz0mUzGH0EQxMmERE8QbQaJniDaDBI9QbQZJHqCaDNI9ATRZpDoCaLNINETRJtBoieINoNEf4K4n4YJYxumGS+W/fEtwtUX5TwaGRi+L8Yvw5hbhldp6JdcT9QIib516J1MweDDRY+Be/40SuIWWFAOO637PsXkjpvJAszExXgTUm60bcGw5HqiRhot+uHVgluF8lAsgp0vQHp9DyYeG77rOXCjDgh2vgjW/hHMJNPQPy65h5Ik3N0oOPdwOLRg1JemvvTFMhDfyoNVFEtSDgVmmyyMPUj6rvVBoid0OHbRC8HezcJQkFg1RM+Fgg3xJxpicRlHDa4cjFlJunpwbwWmt6LZxnqfgcEg2zBI9IQOzRS9ueGu5RALFhj7QuPPWTAsa9y4UR8e+O9lZGHmvS2MmgWY0RR+/y82vrAUPmSgV5K2FnofbENK1HvOhsTSNkwn1mDw4ZqzNo+vi2Vh6Q7g7pT/ng4kekKHZoo+NeePdxGFYL6VbETpNurxRWea7oXDPbgqpvExD9O7lUu8UDyCCVkHVC1TJi94OwfTymWNAUNGjp/h6HSKKvscMyT6Y6ZVRM/ofX4A3lgrq/BIjXoNEnk3saxxCTzcAxM9O/7B/QMg/Uu9vh+4DPHDyn3tnW31dB3R94xf2tgbG/4ZSIB9eieXYSzJZkE5SG3lwFjNwuSLZegTr9egb4rNQtx7HUDcMGHsX/NcXvCGpGwzsr6iT0L/TzhPOWfGxMqns6fTN+VunKZQegMGnmYgtnrk3M8pZ3IDrk7qzRg5xufh6gsTppcOPNuz2RxvFwMG3A3cn3hbyqmtzC0l+o4fN5BQbYiJxzkBjTqIsY3K3DhtqCvs6pL3YDCXlqEDd0C723U5Ouqfy3nPcBq0TgUhrr6t5BEgD/GYkEa0z3jIvkGxAMarRY1G9hL6Hm9DCmXfF/I2zLx87aQNq/P6iD4Jg7MWpLFJxFAsQnp1U9mxinkZeGlBWmEya2sbhiQdmQ8221y1wRaXZ14ogrnu7tE0t8wtJvo0zHhKkzQIsVH7rufBz7ZW0774CngEdsWEZwqSDigy+BlFMGbVnZCU8RW4i/YwJuI/8/HYPrsWzKhEioL5Lq0QfhKGFuxKB6gMRUgvrITWuSg0Pl5HAK/55Zsb2EmQ5Gewj2AiYB8E58VYzemVU3E/h6lNSGjavrRH09wyt5joN8HwekaJ0CKK/i6eoqtG+mdoVN/PeqP66HqlmzbfLvqviwLOe2DF1ojsdMPOQYybyieh/4kJiY94CJKJr8TAnCCE8v34qbAJiX33fkVIo41ZWZ3XJvqkcCLERrYMP/VmU+qEMGIH7INU8uIGNgKbMIzvd28Zxt4I+yo7pnz2N54WOtsipNdNGJ2q7Ns4yy12P9dk+za3tGx0mVtK9HVd049nUAcimQojsLi59Tt3WqCzGRhM/0JFOmw9LsbXBVH0QZXu8JrfuJSdUtznNx3tLRMGxDQe8hmBrM5rEj1XxgLMPFNsggoClM32eNEXITVXWqLI6H2Cn12ExDN/muF3yGDFvPrkSDYjaEKZW0f0Uxkw0Fqlpt37eysQ20Uj2X5W0Vj5fYRpbnaBp+SyBqoPtoNy1lELXOOQN0qOGNq8hBxMCvF4n0PdgbgkuX0UFmR1Xr3okzCBZ28LwQL1mMpC2r1AchLDiT5074Z/vvVuhY/nBhp1B+KB88dCE8rcVNGnFyoupiVWYCy5DfH3eX7DI6iB4Uadz5d3VgU+CgucQg4mg9Y2rPdOHFXS7pi+0Q43fHt9zXe9LrhxyYRQFyIvIRYVnRqOAzASmh3V/W2uEcvKWr3o0fJP1pilJDnbi85WOE6rM57l20tgXISZIZ5pNqPMTRW9TrA/WnrOJzqBnYE/UlUk34tKGzY+yssfVO2W23TRiw0ygGABYu9E/ywgmHmI7XsXSssa/EyGQvS4fGjvJQzOQUzYm1HnRYLCxtzGsTgLUKFa1jagzC0jemv/AGLPQ46PsAEcn30Jdh5S7y3nLbPQc2jsdhvYi+JGXITEczFej6ZP72sV/eOos4YKeIpfV9En0WI1qP5loIFUXOOq8yJBYePJLe8x0nIHch9Nx5tQ5qaKnjOEsEmUmtNwgFEYvBo4t9sPm754eTrJhpcGTd/I07RPYKOPvFSoEFjnYc90UIge+zlUGUQBqPMiQWHj6mdzzS3z8YmeHQchIUDhCO5KR1qEwuDRwW63RTCS4n4DIo6m+IEzghBqEJE2VdgnsNGrRp8Q8FGpWOfKZzooBMCtmWXvXoQz8YQfXNR5kaCwcRRnMA7BG7TRZT5W0TvOOMLxgnIUVRg8MtjQEUNqLkKFetTBOQd/YCLMOUfTPsGNPsRnIhDsYCWrc9UzGQrR4zo73INB37Ojo86LBIWNB5HHZJTZXK/oqYnjG1DmYxa9cDYfcp6uMnhUuOOoqCH0aEdO091wJfcQCW70/A6w45osud4HdnQKqPPgZzIUouc6FPF4NQjcUfq/1KPOiwSVjXGc9oxQeNGrCWU+dtGzQk9uaZ6pqwweCWHUTUim9D5MSKGRT8/4Iq+5nW3ltwMEeMeQgFlRFfZRNXruOLNow3TQqYqLzxtNXueqZ6pFLxyhyl46EuA6WsnpizovEpQ25l+oktaRgN/jsfFlbgHR+x0UAjf1lAaPAB6NJEYOAq9VfccgurTYq7XqRs83YsefO+gLPqJDVDnI6lz9TLXoO8Y3wfDsVwRzaS3wlKb3UZZzS5U5tqjzIiHExr2zR0jEqvyxl2cO+HploQllbg3Rs3TYfTFoUy/E4LpwPvW601YGXopEcL4QEb8d4AT3IxpGBkafZpypmfQjGuwTXkFveVVhn9BGL3ZSbATbsSDmfOxjEYZemHw+CzmYea+uc/UzQ0QvmfWwjnPG2IAhd1b2NFNy+MJJduQuxOq8SAi1segnX3IkM5ZMGHvM8rcGEwsWpA4rFWutWqGbpvUsc8uIvmMcu8MGTI1CDa4Dfo5kXawEv3kX9VqByJ/L0nhlsgr76DR6cfQIDAUbYo/4Ri+rc/Uzw0XPYK/Amjp5YrdRLKPUeZGgZePXcHddb8/IXN+EgSaXuXVEz9YiSby+yUNc9KbTMrgabp0awcPJhfO6Es8/q6D3wQbE2EgZVJnM2WhVeOsriCrso93o2fvhS+jNMByKBa5DCqtz9TP1BOBwbwUmVwPy5AyGOYjPqh2+1HmREMHG7BsEBvc2YyWwvFWWdc0tc8NFT0RgfB6+cadrWl9QOR4qX5tpnXxyeeK+gtMC4HqVfk0ogugRVZeZRE8Qx4zKOacRkOgJon6o//UeOZxzzpZ6yVAXSPQEUT/wfobOmbrou1G/j7AqINETRB3hPkxShJSh2lQzYBQf7+UPYEx3XV4LJHqCqCf+c3p7/wCmX6xUNvDYxh73XUEWipBKNmGUZ5DoCaLe6J/Tl0LYjKDOkOgJohEkYfB5Vv1vBZRnAROiP0qjIdETRGNh/+LPaKK0qx9byJZ29xNr8I2Ow1UjINETRJtBoieINoNETxBtBomeINoMEj1BtBkkeoJoM0j0BNFmkOgJos0g0RNEm0GiJ4g2g0RPEG2GK/pTZ/5S5ls4deY7OHVmCE59+T10nv0BTp2/IaXz/HXoOvcDR+eFEqfOX4PPzn3vwf6uxPF0XrjO0TXA7n8dPjvnR8xDPei8cFMDlo7PZ3VUbFQb7F5iHquhXuWqDlbXImIaFSx998WbHj2XbjmcvjwMXQO3pPhtoMJ9lmj/EqxdY9zfuwZY3irX4bha6Rq46SuTSPfF4UA80Xd++W2Z76Dz7BB0nrsGnY6IWcblD+keuAU9F254dF24Ad1OxfEFLmW09Fv3RX8lu+DKEzOK6bk04iHGyRDzLSKml8PS4fzVAitrrejmWwcxfycFsZyltiP+Fg67l2j/Em67xu275xLrfErgtPj36tGrd1bO05dvS/FE33V2qMw1Z8TuPn8dui+wTKOHXLpdZsSh59Iw9LAHOJQM7WSKFbZMVxn3757LLN5NU773JUZFyA6SzHpcuQOfX7nj/NcXJ8Duw923WiT3jsyVETh9ZRh6dLh8K4TgSo0Cu4//3o1CUk6nrLi87P/L9aaNpL5EfOUuIdpDhi+/AbC6Pf3VCHzO+Pp2ia9GnN8YX3x9G774852aOX1FLL8fVyMy/g+CVSPaWYKEkgAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, Image" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEachRow.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:ForEachRow>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="0, 0, 0, 0" BrowserType="Edge" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAScwAAEnMBjCK5BwAAAsJJREFUWEftlj9IclEYxq1NG4xAodyaRJDCTZCWtlAhSHBwEAeHxFy0qcXNpiAog4YQhwhERNFBglr8NwUODv5BBAXBwJQGK+LEOXDPd897vd4rt49v+X7wgvd9nvOe516996pC/xgVbCxDrVZDKpWKVKPRgLIsFAVQq9U0gMFggLIsFAXY3d2lAfb29qAsC0UBut0u2fzo6AhKslEUIBaLkQBKULTaaDQim80G20uxdIDX11dULBZRKpUiZ+9wOND9/T16enpC7+/v0C6JrACVSgUdHBzQH5xUud1u1Gw24Zi5LAzQ7/fRxsaGYAOuVldXBT1+4a9oNpvBsQyiAeLxuGBgIBBA5XIZWimPj4/I4/EI1uG+GHMDXF5eMgMuLi6gRZJwOCwrhCBAq9ViFn5+fkKLbHq9nuQsQQD+4xXSbrdROp2Gbcrd3R0aj8dMbzAY0HkWi4XRMMwuz8/P1JxIJPgSgdOy2SyUUDQaFQ0eiUSoNhqNGI1xO51O0SH48nHazc0NlFEwGBRdi+G009NTts8/WFlZIab9/X1+m/D19UWH3N7eQhmFQqGFAba2tohmMpmYPuMWS4n5+Pig+vX1NZTR8fHxwgBiV5ceDYdDari6umJMHJz+8vICJZRMJom2vr4OJcLJycniANVqlRrOz88ZE5/pdApbFHwSYni9Xjr/7e2N9mmAfD5PDZubm9TwW3CzcXU6nT997kOhUGBMdrudmpRiNpulA9TrdcbElc/nI+EmkwldJAW+1/EDy+VyCebh+v7+pt65d4FUra2tIb1eT/6I4tLpdMwTVKqYPfkHh4eHAvNv19nZGX9L4bsALvjNwlcOIgiAwZcULlZaOzs7cBvC3ACYTCaDtre3BYOWLfwGLJVKcDxFNACfh4cH5Pf7yTCNRiPYhCutVousVit5L+RyOThmLrIC/E3+B/gBD7ydkwql2HYAAAAASUVORK5CYII=" InformativeScreenshot="639874700a4b74bad3dddd4324d7807c.jpg" Selector="&lt;html app='msedge.exe' title='Rpa Challenge' /&gt;" Url="https://rpachallenge.com/" />
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

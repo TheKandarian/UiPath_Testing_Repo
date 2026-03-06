@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://cloud.uipath.com/sogetujenbmo/DefaultTenant/testmanager_/",
+  "defaultProject": {
+    "id": "9450879e-946f-0000-edff-0b4928421871",
+    "name": "UiBank - Loan Rate Functionality for Young Applicants",
+    "key": "LRFYA"
+  }
+}

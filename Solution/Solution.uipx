@@ -1,0 +1,12 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "734b2a2d-4250-4334-bc25-f40270c21cec",
+  "Projects": [
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "RPA Workflow/project.uiproj",
+      "Id": "47f90af1-9f8c-4300-b6cc-55150a305744"
+    }
+  ]
+}

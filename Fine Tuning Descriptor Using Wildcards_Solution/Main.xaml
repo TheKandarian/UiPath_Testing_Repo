@@ -1,0 +1,144 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="850.4,1528" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Security</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="36">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="545.6,1463.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard sap2010:Annotation.AnnotationText="Delete double spaces in the opened text file" AttachMode="ByInstance" DisplayName="Use Application:  Notepad" sap:VirtualizedContainerService.HintSize="483.2,1351.2" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" OpenMode="Never" ScopeGuid="152825da-9f3c-4d3e-9755-1d0bf9b1939a" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,1028.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'editable text'" sap:VirtualizedContainerService.HintSize="387.2,199.2" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" ScopeIdentifier="152825da-9f3c-4d3e-9755-1d0bf9b1939a" Shortcuts="[d(hk)][d(ctrl)]h[u(ctrl)][u(hk)]" Version="V3">
+              <uix:NKeyboardShortcuts.Target>
+                <uix:TargetAnchorable DesignTimeRectangle="9, 63, 1161, 492" DesignTimeScaleFactor="1.25" ElementType="InputBox" FriendlyName="'editable text'" FullSelectorArgument="&lt;wnd aaname='Horizontal' cls='Edit' /&gt;&lt;ctrl name='Text Editor' role='editable text' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Horizontal' cls='Edit' /&gt;&lt;ctrl name='Text Editor' role='editable text' automationid='' /&gt;" Guid="b3ea6984-34f6-4966-8d24-d5839212fc6f" ImageBase64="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" InformativeScreenshot="4e47804996007398b0e72d8658276843.png" ScopeSelectorArgument="&lt;wnd app='notepad.exe' cls='Notepad' title='Test_11 - Notepad' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Version="V1" Visibility="Interactive" />
+              </uix:NKeyboardShortcuts.Target>
+            </uix:NKeyboardShortcuts>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Find what'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="387.2,218.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="152825da-9f3c-4d3e-9755-1d0bf9b1939a" Text="  " Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable DesignTimeRectangle="117, 52, 228, 24" DesignTimeScaleFactor="1.25" ElementType="InputBox" FriendlyName="'shouldmark'" FullSelectorArgument="&lt;wnd ctrlid='1152' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1152' /&gt;" Guid="1dab7834-c5ea-486e-8058-1b93f5df6439" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAOgAAAAcCAYAAABrqvN3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAIUSURBVHhe7ZjhzYMgEIadi4EYolM4jcu4hBvw3UFRoC2SfLXej+dJ3qTnwYnNvRGZtm0LCCGbwqAIGdZu0MfjgRAyorcGBYD7waAAhsGgAIbBoACGwaAAhvmnQZfgJxfm9Rl+jbO6V9235Vf3AXgPBu2CQeFeMGgXDAr3MmTQdfHBTVOYolzwyzORG3jOeclV3byG2bvnvCk4P8uVTNv8Zdzm1rBUdfR+zdh9DZKXRLlmjXfWOXiXrkc5/7IGH+/lJarXoTX1GctyAFcyYFBtUmnW3KRihMllo2lOmlwcG+NoCm3sxOKLXDRZihN189dxnavrtEZp1iAGVGO6Ks5rSmN9fhhhnbMZlZQ/DH2sYx93TAW4nEGDatNKw78059HAiTJuc8KLWUbmvqnTzZ/FDQNrSm/UTg2AixgwqLBKo7q8xSy3sR0zVI2fKcd35n6tjtLE8iy67T627KqeQSUv22DdFldbZYAfMGbQgvRtN2KONifc/gbV32mLu6dH1xTHlTmA6zk3qDbm/s2ZDTpiMolOv0HVLPpbcvEbL889q/N5bD9uc/m+Y89Tf68CXM/QG1QPho4t4ZtT3A8NrQb4fIorRLPnmnMxt1dHt9i9sf24PN2NteKJ8JhB4zr0BPj4AwAuZcigAHAPGBTAMBgUwDAYFMAwGBTAMBgUwDAYFMAwHw2KELKhF4MihOwJgyJkVlv4A3KuL6yWFT/UAAAAAElFTkSuQmCC" InformativeScreenshot="83c46351b31b982636dada163ffe7f59.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='notepad.exe' cls='#32770' title='Replace' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="17, 56, 96, 16" ElementType="Text" FriendlyName="'Fi&amp;nd what'" FullSelectorArgument="&lt;wnd ctrlid='65535' title='Fi&amp;amp;nd what:' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='65535' title='Fi&amp;amp;nd what:' check:text='Fi&amp;amp;nd what:' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAGQAAAAUCAYAAAB7wJiVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFySURBVGhD7VbZjQMhDKUq6nE3FEMv1DIdOLa5CXNEu6t1JH88TczzkeENNu44DjTogQmiDCaIMpggymCCKMMgSERwDt0GECvvMaQe/Bz/Fft9WAT5qxc3MZ/CBFGGDwQZ+fI7AHppax4hpME3YQTfWp4H9ltzL/VSmH3EBox3tcgPfG+vzkPJkTC0dYqPNV+JU4r7GQJx4OuGFV/iEnORN6u/bISBIyTiZVMmQbKfr5srPnVeUUwgQaX2Va3MQewCSdzEv9fVjJ+dkOZ7xZ2tEViEIjiLA3SSJnt7mTjJVdFOFts3vgrx+4JMG7Lhx/WpLdEzlefTWpIjYqD2mNtZhQlywZ2tMbjP0zrNB+cDtaTc9yGQUGLvYtdauWXV9mgn5I1bZ0gd8Pvcuef3WbLa17VWjmrZDNnZ9KW3WxbfiugmdJZbvuiBW+2bWnxh6O2KasmNrgrC/yNzcuraul4Mghg0wARRBhNEGUwQZTBBVOHAFyV3FWoRNaW7AAAAAElFTkSuQmCC" SearchSteps="Selector, FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Replace with'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="387.2,218.4" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="152825da-9f3c-4d3e-9755-1d0bf9b1939a" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable DesignTimeRectangle="117, 86, 228, 24" DesignTimeScaleFactor="1.25" ElementType="InputBox" FriendlyName="'Edit'" FullSelectorArgument="&lt;wnd ctrlid='1153' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1153' /&gt;" Guid="8ee64767-f0a7-40f1-8ab5-2eec93ec3bc0" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAOgAAAAcCAYAAABrqvN3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAB7SURBVHhe7dOxEYAwEMAwNs3+3W8QOhpCjQvpziP4mpktqZlBpXDPoGstSZGOgwL/MyiEGRTCDAphBoUwg0KYQSHMoBBmUAgzKIQZFMIMCmEGhTCDQphBIcygEGZQCDMohBkUwgwKYQaFMINC2Oegkhq9BpXUy6BSttk3VvzCoZmEnjUAAAAASUVORK5CYII=" InformativeScreenshot="dcc8d8c12865614dc4388548df9fb1c4.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='notepad.exe' cls='#32770' title='Replace' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="17, 90, 96, 16" ElementType="Text" FriendlyName="'Re&amp;place with'" FullSelectorArgument="&lt;wnd ctrlid='65535' title='Re&amp;amp;place with:' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='65535' title='Re&amp;amp;place with:' check:text='Re&amp;amp;place with:' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAGQAAAAUCAYAAAB7wJiVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAIOSURBVGhD7VfblcQgCE1V1kM3FmMv1pIOXPAVxEeyGXfWDz/umSgKF2/AzHGep9tYB1uQxbAFWQxbkMWwBVkMTBDj4Djc0YAC7Szb9BkojnLatmz/iR6v7/IVgrQCW6cBhQEj5t9iVUE4OMflBEFY7dQBzsj5V9iCjPBSEKoa5ZQCBwp/sXqulhb8AADuiW0P15nsV8RB36Cu9khrSw64PtvRr7HMNuKRUMdT1ZhyS+vQJ4unbZzXKR/koCOHqS9qwKOWZUTLorFKpBBWK2YnP7he6SgC7ic7jsNh8ThhLT9k7ysnGQ8nHbQ4zDGPC8U6A/6wwcg9klfJMXPA/bNF4Hh2qeu6AgrhijelYa8SlHaGW18JdzwYSIQoFIlD1VuMvTg9jjLOiNPnuKmQWB357Ub4pGvRQnnTmpafQYLYEnzbKXzFQ+0dcLbxPQkydlpLfig2/vo2lMYtXr3n1nguHrQsmr9K/J5Qy87n5HNoWaXgSYRRrJFNglofrsV7ILxcoRWCxljdVtp6bo3n4tGl7vssqxJfNamnVnbyw9ucrLJRsvG+yYLc3yF9HiW8zfMKd4kc93lJjnI8F48EkQcRDjkk5NH4ilLMXv6xLONYf0lGPzgfvs6SIHH94Curz0NA5lDlxHnhi0Bio08w8lzYuKjmOWCCzIJMYOM32IIshi3IYvgDQTY+wRZkKZzuB5eCaUCuHFtfAAAAAElFTkSuQmCC" SearchSteps="Selector, FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.Text>
+                <InArgument x:TypeArguments="x:String">
+                  <Literal x:TypeArguments="x:String" Value="" />
+                </InArgument>
+              </uix:NTypeInto.Text>
+            </uix:NTypeInto>
+            <uix:NClick ClickType="Single" DisplayName="Click 'unchecked'" sap:VirtualizedContainerService.HintSize="387.2,157.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="152825da-9f3c-4d3e-9755-1d0bf9b1939a" Version="V3">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable DesignTimeRectangle="357, 114, 100, 28" DesignTimeScaleFactor="1.25" ElementType="Button" FriendlyName="'unchecked'" FullSelectorArgument="&lt;wnd ctrlid='1025' title='Replace &amp;amp;All' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1025' title='Replace &amp;amp;All' check:text='unchecked' /&gt;" Guid="f7ae10f8-2a94-489c-af77-3bb599c94210" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAGgAAAAgCAYAAAD+Fz2gAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAIrSURBVGhD7ZfBlYQgDIbtiW6oZG+0QitUsefpwA7YREUSRJjxrUNmN4fvvcHEmOSH6EzzPEdFLiqQcFQg4TCBpq9vRQBME7aoOCvvh2nCFpvD4/FQBqACCUcFEo4KJBwVSDgqkHBuFMhHO01xqmCsi6F6zxXwOSa6ULPdT3Bmqcn60kbzup7jzQLVkgrRWRDK+uL6VUYKBLUYE60FkQ71fKxAQHDRTDb68volBgqEdRiYBtV6/pRAeKoMFGujhR1pYDfmEbjGsdbCPduYBD+/xy2eA7GtyeMUfXkO4L/bIa4PxNbK44iHSWAc3o8nKf1OdppXoxcdBggUlsLoSMiFrutlru92jIONdpsocD/acefudtoIfB8UsfbNsDYSYy/3Lhsl59jOo6Soz1uSU2kvfF/gZoHSTuUYdzwhLHl2wmrFvVB8N1ail0dBU5By3cmxwc0ClUltp4cWtjThKCKOn/PiGsUHv44pFmtrcqvh3Tw4Sx01f3byWzU8x5sFStfpZ2kv+ZqdXit/ryOOb4CLJ+iUE188VdVnvRKbM0CgbbaTU5TeSWnN7RiHjsXyFLYasb2v9qb130HneWTOrudc8T3Wyut5hghUNmZtOjYSGoRUvtIMsfM/uvw5AXZxHlXp64+ONfBvfMWd55F9jl9smSwezavRiw43CvRbXC/uL6ACCUcFEs4HCPS/UYGEowIJ52mBlLEwTdii4qy8H6YJXSjyUIGEowKJZo4/s8FMdNkPPs8AAAAASUVORK5CYII=" InformativeScreenshot="37672d34cc5db5423f755a92ad05cdd2.png" ScopeSelectorArgument="&lt;wnd app='notepad.exe' cls='#32770' title='Replace' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Version="V1" Visibility="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="559, 420, 1200, 614" Arguments="Test_11.txt" FilePath="C:\Windows\System32\notepad.exe" IconBase64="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" InformativeScreenshot="ea22e5290d7a2b418965e1613dc1219d.png" IsExactTitleEnabled="True" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='* - Notepad' /&gt;" />
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

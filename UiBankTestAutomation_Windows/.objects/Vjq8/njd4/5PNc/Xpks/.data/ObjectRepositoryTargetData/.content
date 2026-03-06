@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HRhiVawT6EqD4AH3DStR0g" Reference="ibbisoNgjE2QQWGQYgBMpQ/Xpks7dqk0kG8iS3Jt61Iig" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://uibank.uipath.com/loans/apply" DesignTimeRectangle="706, 668, 509, 54" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl tag='SELECT' type='number' class='form-control ng-untouched ng-pristine ng-invalid' aaname='' /&gt;" Guid="72eb4888-3055-4ebf-af70-33b1dc5897c6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiBank' /&gt;" SearchSteps="FuzzySelector" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="706, 649, 59, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Loan Term' tag='LABEL' type='' class='' check:innerText='Loan Term' /&gt;" Guid="8a6c5d90-dc7e-477a-b7d3-1abc3d45e9f3" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAD8AAAAXCAYAAAC8oJeEAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJaSURBVFhH7VU/a9tAHPUn6vfQbvIJtMVLJnvMZDy4UFy6FApxl2QylOIhUAJOwWCy1HhQCjmCY8UxkoMTcYmkk6VX7qSzrD+uKXEn2fDw6ffn/d47HafSdfkdiopSOlAk7M0XFXvzRUVs/sslmHGJWU7R/0Md1HAQ2Emwq3pO7e4Rmz8ZwKcDGDlF19VDTFs13B8rmRw5PhK5STWqaxzEPXxdUXHfqsXxDXjSAfciG5f8idnr3PL/vQpSPsCEzxLrsPa2UcO0dYS7SpZ7i3kFxpWOgFlgYwLPduDfnGIic0MTWFrwdAKPWnB1E9A7Ye8FAagJRnmvDn8JeMPmSlQaWfMq5iMTYCZc2a+1w9mce07g8pNycxpqt014VqSFAcG4i8ehCZ/XzR3BY538i/mzXwhsDY/8rfLnSh10AbCfaphjGhYyVz6EZSBpfqlhIXe88QMMJmgrKUAiY/6bhoDrkf2VJl6og9czya3jubGmnXN/krVtODYQ/P4cbbYCY2QBt+3EzL+a5w3+qJlouOvrwmBejvTCnHjmAuVagIu38JLafYm0eSGW6nDHZAXPRjiTcz9041OUoz3Nl9WzxfxsaIndW28Q5sedzbkdmRf8DwM897oJLL6qWe4c7Wm+TM828yLGj9eH6LKpfsQrdeB8VzbkUsf+DeYFPyN4kke70YFLTVDen+bO0Z7hS/dkzAPxJ4dfJGUF03NNXDY8hiX/DMlLS8GsTxBEuYDqoKPdvXnB3yPwWaSHOXD79XB2mvvN5guIvfmiYm++qNibLypW5kulUvGwbr5ovz9UUGgSad2ipgAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, Image" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3b1fbcba922d19c8f96b2cbb37826b77.png" xmlns="">0swa_mpVYREuuMv5wWn1akA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,6 @@
+{
+  "Name": "Practice 2 using table extraction",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

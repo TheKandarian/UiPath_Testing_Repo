@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://staging.uipath.com/UiPathTestCloudFusionWorkshop/AgenticTesting/testmanager_",
+  "defaultProject": {
+    "id": "a30ff583-a1a3-0000-d760-0b493a6a55a2",
+    "name": "UiBank - Loan Rate Functionality for Young Applicants",
+    "key": "LRFYA"
+  }
+}

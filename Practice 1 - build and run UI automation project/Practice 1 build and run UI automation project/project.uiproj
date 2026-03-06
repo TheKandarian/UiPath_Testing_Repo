@@ -1,0 +1,6 @@
+{
+  "Name": "Practice 1 build and run UI automation project",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

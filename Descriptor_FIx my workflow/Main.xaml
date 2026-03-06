@@ -1,0 +1,179 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="803.2,1223.2" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="66">
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="62">
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="This Process will:&#xA;1. Search for &quot;The Ice Age&quot; movie in the IMBD webiste.&#xA;2. Get the IMDb RATING.&#xA;3. Displays it through the messagebox." sap:VirtualizedContainerService.HintSize="909,1646" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Edge: IMDb: Ratings, Reviews, and Where to Watch the Best Movies &amp; TV Shows" sap:VirtualizedContainerService.HintSize="484,1546" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="46fbf52d-ce10-4d6f-bbc9-9e43f0a9b108" Version="V1">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,1301" sap2010:WorkflowViewState.IdRef="Sequence_1">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="MovieRating" />
+              <Variable x:TypeArguments="x:String" Name="MovieName">
+                <Variable.Default>
+                  <Literal x:TypeArguments="x:String">Ice Age</Literal>
+                </Variable.Default>
+              </Variable>
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="416,279" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Movie Name" Title="Enter your favorite movie name">
+              <ui:InputDialog.Result>
+                <OutArgument x:TypeArguments="x:String">[MovieName]</OutArgument>
+              </ui:InputDialog.Result>
+            </ui:InputDialog>
+            <uix:NTypeInto ActivateBefore="{x:Null}" ClickBeforeMode="Single" DisplayName="Type Into Search Field" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="416,259" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="46fbf52d-ce10-4d6f-bbc9-9e43f0a9b108" Text="[MovieName]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.imdb.com/" DesignTimeRectangle="568, 181, 606, 31" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'INPUT suggestion-search'" FullSelectorArgument="&lt;webctrl id='suggestion-search' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='suggestion-search' tag='INPUT' type='text' class='imdb-header-search__input searchTypeahead__input react-autosuggest__input' aaname='' /&gt;" Guid="b4381635-eeb1-4b80-965b-827ffd53c1ae" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAmIAAAAjCAYAAAA3zWYGAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADQSURBVHhe7dZBCURBDAXB0RD/KsZgPntdAdOXKngEoqDPzKyZmZmZvd/5f5iZmZnZm53d3Xvv7wAA8JAQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCInJlZMzMzM3u/D3m4ZUcAbXamAAAAAElFTkSuQmCC" InformativeScreenshot="4a7e7fff6a8c7e0edb8f37d179de10da.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='IMDb: Ratings, Reviews, and Where to Watch the Best Movies &amp;amp; TV Shows' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="509, 181, 59, 32" ElementType="Text" FriendlyName="'All'" FullSelectorArgument="&lt;webctrl aria-label='All' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='All' tag='LABEL' type='' class='ipc-btn ipc-btn--single-padding ipc-btn--center-align-content ipc-btn--default-height ipc-btn--core-base ipc-btn--theme-base ipc-btn--button-radius ipc-btn--on-textPrimary ipc-text-button searchCatSelector-button searchCatSelector__opener searchform__categories nav-search-form__categories' aaname='' check:innerText='All' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAD8AAAAkCAYAAAA+TuKHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG7SURBVGhD7ZmxasJAGMd9Bt/g0CFPEOgiOJTudesmOLgVukhBfIAiwd2lFLQ4iCSDdCh0iy9gh9KldCm4iw6Ff7nkksbPgLEcB/W7H3yQf+6G+919JMOVyuUyuFaJvuBUO/L1eh3z+RybzQanShAE6XMqL8VPWTohV16eOAdy5TmcuiRXngtWXmHlrTwTzMq/TtC57aDzuMzPhtEvv5rgSggIcY7hBxl7voaQYzcv+dkw2uVX941YSAjUvPfdQSpLs2E0y39ieBGLR+X2sdPQVJZmw+iVf+ujJmVaEzx1HQjhoBdmxqkszYbRKr+8cyOZZrAFwh4cIeB0M/ZUluYDLBYLVKvV385SValUEIbZXS6GPvnvED1HLqYJf53N7ThLqCzNB5jNZnviSU2nUzr9IPrk1UnLVnfP3KjirDpBQmVpLsBgMNgT9zyPTiuEJvkt/Pb+aaR1+YCVnEZlaS5IdgP+Ki7RI7/20Y4Wo1o+IW39Bh6+cmRpPoLxeIzRaERfH4UW+fTf3vKhGjwljL766p9PZWk2jBb5/4qVV1h5K88EK6+w8uzlWV9asL6uYn1RmWwAyytqjsVa/gfVDZ0zFnPlGAAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NClick ClickType="Single" DisplayName="Click Search Icon" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="46fbf52d-ce10-4d6f-bbc9-9e43f0a9b108" Version="V1">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.imdb.com/" DesignTimeRectangle="1196, 138, 24, 24" DesignTimeScaleFactor="1" ElementType="Icon" FriendlyName="'SVG iconContext-magnify'" FullSelectorArgument="&lt;webctrl aria-role='presentation' id='iconContext-magnify' tag='svg' /&gt;" FuzzyMatches="10000" FuzzySelectorArgument="&lt;webctrl aria-role='presentation' id='iconContext-magnify' tag='svg' type='' aaname='' /&gt;" Guid="2f726803-4c44-4587-88d7-325f68213b5f" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAF2SURBVFhH7ZYhz4UgFIa/P23UaNSo0ahRo9Gq0ajRarTy7b3jOC4DOXivm3fz2SjA4NmLHPwTN+ER0XlEdH5bZJomMc+z2LZN9nwOW6RtW5GmqQiC4K2hbxgGOes8TpFlWYwCesvz/KOEDkUgEUXRvlmSJKLrutfRoNV1LeI43schfFbGKoIFVYm+7+XIO5hXluU+rygKOeKHVQTfBC2OFFxAgOYjLV+sImEYvhbFcXBAMiSChHwxiqzrui/KSYOgVLjyKkYRREsiPjHTcWZZJnv43FtEPW9cUS44kq+KAFoUdYJTG1BzSB7J+GIVQd2ghauqkr1mIErVlyuuYxUBlAoaboRpA/0JsBU+F4ci2FiVISFEj2Z6g5qmEeM4yhX4HIoAyKhV09RQ/FBv8GFTn28yThEC1xgVkx45bI7bgc3pyJAEifjKsEW4qB+5j8zXRcAZmUtEgK/MZSJAlcG/zRGXigCScb3Il4tweUR0HhGdm4gI8Q8Xdir42/EhIgAAAABJRU5ErkJggg==" InformativeScreenshot="5409f06d3e163a2b709166947bb25368.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='IMDb: Ratings, Reviews, and Where to Watch the Best Movies &amp;amp; TV Shows' /&gt;" SearchSteps="FuzzySelector, Image">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="568, 134, 606, 31" ElementType="InputBox" FriendlyName="'INPUT suggestion-search'" FullSelectorArgument="&lt;webctrl id='suggestion-search' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='suggestion-search' tag='INPUT' type='text' class='imdb-header-search__input searchTypeahead__input react-autosuggest__input' aaname='' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAmIAAAAjCAYAAAA3zWYGAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADQSURBVHhe7dZBCURBDAXB0RD/KsZgPntdAdOXKngEoqDPzKyZmZmZvd/5f5iZmZnZm53d3Xvv7wAA8JAQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCICDEAgIgQAwCInJlZMzMzM3u/D3m4ZUcAbXamAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ClickType="Single" DisplayName="Open Movie Card" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="46fbf52d-ce10-4d6f-bbc9-9e43f0a9b108" Version="V1">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.imdb.com/find/?q=The%20Dark%20Knight&amp;ref_=tt_nv_srb_sm" DesignTimeRectangle="450, 423, 116, 19" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'The Dark Knight'" FullSelectorArgument="&lt;webctrl aaname='The Dark Knight' tag='H3' /&gt;" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl aaname='{0}' tag='H3' type='' class='ipc-title__text' /&gt;&quot;, MovieName)]" Guid="488b8b41-0d50-415f-9d6d-0c63e2e0c412" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAHgAAAAXCAYAAADAxotdAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAVJSURBVGhD7Zixa+NIFMb3XxGkUKdOsEVMijNpRIp1Z7hCkEJwsIJAMGnMQjALi0mxhIUgFg4TCGoOHAioCKg4UHN4C+MtjFwEbbGgIjBFQIXhOyQ9SaOxlDhe527X+IMpNJoZvfd+M29m9ApbbbReiRVbbZa2gDdcW8Abri3gDVcO2Ltx4DxaJggBuEcSJElC8yIoj/RDCjERvueOA7BIbPcDujUTuyXJhCu+q1E4JnvGseeF2NTN7fTuljMy+qcH7XUTxpUvvqpXZvO+hVWjnQNuJs4/VtLAvAxgF+bC9+KiQr8YgYnNV9EKgDNfpSOuB3NhKlR/YMGf8z3q5R5Tn+fAWgpwCPdjB52TDuyv4jsO8PlJ2qhzYkCTyZjdNtXFxcbkPwDc+J2+d9jMQaunI7HD87UOwHMf1gHVKSbc58w85sM+68OePqPTUoADWPupTeat+K5yDy46lGYuqQDsg3210Y9hnFpwxVQ1Z5jcWOjRe+frY44VgHkj2a0JJalvoD/lmkcBvMt+OhHiscch8q8/+LTdTBDeT2CfddC5mlQCLlKtC7/CvDJgBvdIoTE0WLOiXZbKvRmrjUk089Jv/e0XtiJC4FKMzmxM7rOtyoP/UAbsZ76c9GC5QTpG4usAppra2Xqfjs9rZcCyqpKzWWnD/k6NmIfuHv8uLY3TEeccr2rAgI/z39J69UOcPwDMLLR2FsdWT9x07DuLtpsGGrucHwJg5nXRoL7aRfW+yAMuJpsE/bo8G/KYKNkEyIoG6y5tE1xQRspXI4N7LMQw96uZ9stsllWogs/tq5DzlSv7Vsm2lQFLioHBOEA4taFTStc+p6aP3pGjex040xC+24WWGCCsxFx1gMVVFGFopM/y2yHCCGA3JuSkbxt2fBbind5pQo9Xh7CCnZlF9kjQPtTv8fm337TRzsb8w1loXxUTg/bp5qd08iwAnvZpgslof/IQhD6c4wbZKACWFBiXk6SNfSindQcWgnkEFo7Qp0Vg/BUivC8voZUB83twGYKLDgWDh+W8pYDSJChrWcCcEudChOEQBh+UHHAT51wa5YOlUPCVeGVyTUTl3+aLbMIROj0dk0XA4nMizvYSYL7NwlbzYntwjTPfitVRVaoPZ3WAIwwPBVvYCJYhbg9xWQScpcdEeWCKUpeaM5UAH7Ryv8SJ8WRMKoCK7xOJtv+UgB+G0CkQTSM7gRfl3C3fKWmEasBzD11K/8mew6VoxRhg8u3xFVwLWFVpPxVWuaDcr90uPAawa53GUGDeFoifjEkF4NE7SrW/HGD46NPhpvGeO1RFPrwvdQmxAnAUwDZoL5dNuPGpsqods2lCLQvYgBNFcI9p7P3z2rusCCm+c9ptquOuSU/HZBFwlE0WPuV/6UHlbX8mYP168Qj7AoD5640Eea8N81CDkpwCVfTG3GC5uB8digpVpdmdlAa68fJJFGLwhurVFswTEy26IuSr8UnAFBjmwKTskB2ERIl+JbortiDlOD25LxMTETAeXHSyHyayBj2PEWf7UoC5SbejQH3dy22I9SKAY4VOp/hhknxchfEnfwfkVfEna0eBdjTA6F5o+n0II4cqQdU70Ok5mcHLAk4YZyfw6lRd5Ves4LNGY6WpepmYLACONbNz25P+enuFFZz+Bm3mk8PMWiaqALxeRWzx6L4ORfchWJK2f2ExBjYnX+IQeV2acCacmm2jVnSrEP/fvzjgrerE0huC2kLv0sHwwsxXoXxEP23WoC3g/0tzhtFZi1ZsUVR9AH9ddLeAfwJFDMHYheP5CMX8ugZtAW+4toA3XP8CfL8yO18SXckAAAAASUVORK5CYII=" InformativeScreenshot="be1e437a5b4ca79cc19b752a0bd3c602.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Find - IMDb' /&gt;" SearchSteps="FuzzySelector" Version="V1" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="345, 320, 73, 29" ElementType="Text" FriendlyName="'Titles'" FullSelectorArgument="&lt;webctrl tag='H3' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H3' type='' class='ipc-title__text' aaname='Titles' check:innerText='Titles' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE0AAAAhCAYAAACcPyaRAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANOSURBVGhD7Zq/a9tAFMfzZ3QVZBB00HaQIaFDTBaTIaWLoIPAgyFQgaGILCYQvBSTyQSMKAQtRaMzeShoKNXQ4CUkQ3CGoAylGgIaUgQ1fMvp550sObYJjeLqCw/sd/dOuo+e7t1hr6HSwlrLOio9rgTan19f8PvH68Do50rFSqBRWA/fXwVGP1cqVgItBhZbpWJV0JbQM0HzMDrtQGko6JyO4GWbZ8hqCRCEyFpWtvmfaEloFtT4xhexHR0ODT9vQ2T82gJz/3+hWRrn56DdGVA2CEhgCow7pu1lQ7PRSSaWGps9wro01U4UI4QGD/axjNpGDfKxzb+etzpqyTg16Lds44uGlicH+s4TTKiCViDXQu9AgxZYD5ZLnZcw6ff9OpOxIur7YT/zKgx9HJoPx9Kh7hIQMcr4bRkaLTiTbN9Q3pWJbqMOQsRgXJEQ1BtdmFf5Jep5oOVm0+x1Uv0ahs6ENhnDfC9NxSZGNFgZDuPPb6f7MbZ1mFk+ygUtWiejpx0bfep0Pex8C0OLofmwPmaAidPjCbKJILGpztuQWEBKmNXqO8LFNM985jqlgjZH2yxo111sMROtn4wRT9W/7jFjEnQvQv/lJwZOY5D0p4XKVAqus0rQOACbXYy5KB+DRhpXOwlbuZidHsZMQvmeC9eN7H4lM82FKTP+TTkqMqnJmzlxF3x20sJDdhV0+gPY1x6TebxWBFrm2o8Zc2/uWRMk2x6bWEcnWzlWFlrexpq1I5sf9GEMq69B3s6rvBLa53z3FYGW8e8ZaYVcVBMfrq1DlpjxPgy5LiWHlla6WEXQ/LNm6hckqMPMazXxMPyoQL+JHRa0pL+Idib5nH4tHS8+M0cqHzTXhJy0CRDeKMFC3guPDYXQMLlEl13sBQFEVqNCoKBOTwfUL6nRBteH1WL2cJIM3XaCaulcGGgymSYejtLrlBIaXBh7/OSp1frhsy6ERnVj8q9VnrGnAs+CRnL6sJZATlVCaAB+DqBu8Dc/FzQqbwzzgD2/RrZOIB8N4WT3Eb6DYV5/eu5tGRhNF8+nhPb08u/zN5fzyYdXsDnNF9PfLd6jUZUaWllVQVtCFbQllECrfiyeXwm06m8J8yuBVml+VdCWUAVtCf0FCkp6qg1ry6AAAAAASUVORK5CYII=" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NGetText DisplayName="Get Movie Rating" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="46fbf52d-ce10-4d6f-bbc9-9e43f0a9b108" Version="V1">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.imdb.com/title/tt0268380/?ref_=fn_t_1" DesignTimeRectangle="1227, 250, 32, 24" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'7.5'" FullSelectorArgument="&lt;webctrl aaname='7.5' parentid='__next' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='__next' tag='SPAN' type='' class='sc-4dc495c1-1 lbQcRY' /&gt;" Guid="8172e19e-1970-4799-a6dc-f8f12587ff55" InformativeScreenshot="4a1b39862cd35900a5e1e86dfb38dd02.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Ice Age (2002) - IMDb' /&gt;" SearchSteps="FuzzySelector" Version="V1" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="1192, 230, 96, 16" ElementType="Text" FriendlyName="'IMDb RATING'" FullSelectorArgument="&lt;webctrl aaname='IMDb RATING' parentid='__next' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='IMDb RATING' parentid='__next' tag='DIV' type='' class='sc-9d3bc82f-1 lhxLQH' check:innerText='IMDb RATING' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+              <uix:NGetText.Text>
+                <OutArgument x:TypeArguments="x:String">[MovieRating]</OutArgument>
+              </uix:NGetText.Text>
+            </uix:NGetText>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,115" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;The rating for the movie &quot; + MovieName + &quot; is &quot; + MovieRating]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="0, 0, 0, 0" BrowserType="Edge" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAbtJREFUWEdj+HpU4v9AYgZ0AXrjUQeMOmDUAaMOGHwOWNTE/9/VnO1/mCvH/0NzhMFsEE704/z/dIcYnA/CV1aLoPDdLNj+VyXx/P98WPx/TjgXWKy7gBfDUrwOaMzg+c/AwPBfQpjp/9puQTAbhDnZGf4fmSsM54PwiYUIviAvI5y9vE3gv5kOK5id5MeJYSlZDgDhzjxenA7YPlnwPwszhD2hmA/uAFDIre4UAOMvR8TJcwAbK8RgUJCCQgKbA3ZNFfrPxQEJBWQHsLMh1Ddn8pDnAHV5ZjDNwcbwX0uRhSgHmGpDHBDjxfnf34EdzPa1YyfPAYYaLP8lRZjAbG9biGGEHABPA/6cYAxi+9iS6QAjDZb/toZsYDYodeNyACx6aOIAUGICsfuKEAkR2QG1qRB9IDyxBBEFsV6c/0NdOMBssqMA5IDWbIjF63sROQPZATDMxMTw/+h8YXgIsLIg5CoTuQk74OQi4f/Tq/j+L2zk/39rvSiYvbpL4P+VVSJg9uPtYmAahJ9sh8jD8IwqPrB+kDlrugXAYofnCP+fWsH3f0o53/8PB4nIhvTGow4YdcCoA0YdMOoAAJ8hGl9vu9AmAAAAAElFTkSuQmCC" InformativeScreenshot="94a3c139382ccb0ce725b9159b222c7d.jpg" Selector="&lt;html app='msedge.exe' title='IMDb: Ratings, Reviews, and Where to Watch the Best Movies &amp;amp; TV Shows' /&gt;" Url="https://www.imdb.com/" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

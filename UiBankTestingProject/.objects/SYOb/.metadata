@@ -1,0 +1,11 @@
+﻿{
+  "Name": "UiBank",
+  "Type": "App",
+  "Id": "SYObHk76zE-HhVBBVN6Z6g",
+  "Reference": "3nuPHaFs7EmazzL-S6r0Pg/SYObHk76zE-HhVBBVN6Z6g",
+  "Created": "2026-01-28T09:39:12.6677686Z",
+  "Updated": "2026-01-28T09:39:12.6677686Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "RO657483",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "DHSHtKQ20UuZmOR-RSe2Pg",
+  "Reference": "2n5bgrgosUCx8vtAJ-Kn3A/DHSHtKQ20UuZmOR-RSe2Pg",
+  "ParentRef": "2n5bgrgosUCx8vtAJ-Kn3A/mff_fZ7cW0qS6REC1bMwEA",
+  "Created": "2026-02-17T08:22:24.3112336Z",
+  "Updated": "2026-02-17T08:22:24.3112336Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

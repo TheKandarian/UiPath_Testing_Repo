@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="87DItynFhk6c-LSERVNKhg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com" CVScreenId="7a91deb2-4fce-4348-84d6-d7b2f499b698" CvElementArea="458, 538, 205, 50" CvTextArea="526, 554, 93, 16" CvTextArgument="Work Items" CvType="Button" DesignTimeRectangle="461, 540, 200, 46" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                          Work Items' parentid='dashmenu' tag='BUTTON' /&gt;" Guid="93a96724-1b49-48b6-bb5e-0905c2d1679d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7a91deb2-4fce-4348-84d6-d7b2f499b698" CvTextArea="458, 408, 773, 36" CvTextArgument="Welcome, mattias.lind@sogeti.se to System 1." CvType="Text" DesignTimeRectangle="461, 405, 1000, 39" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='H1' class='' aaname='Welcome,  to System 1.' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Welcome, mattias.lind@sogeti.se to System 1.' /&gt;" Guid="82c51049-d9bb-44f2-bc9c-abc0b7c25281" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c4e4c3b72eb10cc9d518971baaaedc0a.png" xmlns="">05Y2nakH6_kSUUF-1t758aA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

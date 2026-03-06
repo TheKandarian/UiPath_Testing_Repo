@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Login",
+  "Type": "Screen",
+  "Id": "6hfLE_iaqUWWZLx_QBXYNA",
+  "Reference": "3nuPHaFs7EmazzL-S6r0Pg/6hfLE_iaqUWWZLx_QBXYNA",
+  "ParentRef": "3nuPHaFs7EmazzL-S6r0Pg/fmS56GF28k-nXz7mCG8n8A",
+  "Created": "2026-01-28T09:39:57.8728224Z",
+  "Updated": "2026-01-28T09:41:13.2148578Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
