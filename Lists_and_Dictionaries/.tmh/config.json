@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://cloud.uipath.com/sogetujenbmo/defaulttenant/testmanager_",
+  "defaultProject": {
+    "id": "d850ff57-616f-0000-c256-0b4926746cc6",
+    "name": "My first Test Project",
+    "key": "TP1"
+  }
+}
